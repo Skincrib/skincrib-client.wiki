@@ -4,7 +4,7 @@
 
 ### createListings(items)
  - `items` - Required.
-  - An array of item objects that you wish to be listed.
+   - An array of item objects that you wish to be listed.
 
 Example:
 ```js
